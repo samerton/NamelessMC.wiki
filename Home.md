@@ -1,3 +1,5 @@
+**Welcome to the NamelessMC wiki!**
+
 NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
 
 **Demo: http://demo.worldscapemc.co.uk/**
