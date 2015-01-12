@@ -12,7 +12,7 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 
 # Installation Guide:
 
-1. Download NamelessMC from [here](wat) and upload it to your web server
+1. Download NamelessMC from [here](https://github.com/samerton/NamelessMC/wiki/Overview#downloads--support) and upload it to your web server
 2. Open `inc/init.php`
 3. Under "mysql" put in your database details (line 19):
 
