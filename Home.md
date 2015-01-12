@@ -2,7 +2,7 @@
 
 NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
 
-**Demo: http://demo.worldscapemc.co.uk/**
+**Demo: http://demo.worldscapemc.co.uk/ (currently very limited)**
 
 # Installation
 To install NamelessMC, please visit the dedicated [dedicated installation page](https://github.com/samerton/NamelessMC/wiki/Installation), which contains a installation guide, requirements needed to install & any other notes.
