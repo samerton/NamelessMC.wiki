@@ -1,8 +1,8 @@
 **To install NamelessMC, make sure you have these things:**
 
-*** A web server running PHP 5.5+**
-*** A MySQL database**
-*** Basic knowledge of editing a PHP file**
+* ** A web server running PHP 5.5+ **
+* ** A MySQL database **
+* ** Basic knowledge of editing a PHP file **
 
 If you wish to use NamelessMC to it's full extent, you can also install these optional things:
 
