@@ -65,12 +65,14 @@ Update your PHP version to 5.5+
 
 **Meaning:**
 
-Your mySql information is wrong.
+Your mySql information is wrong or the mysql database is on a different server and the ip is blocked by mysql.
 
 **Fix:**
 
-Look at your mySql Information
-
-
+Look at your mySql Information and fix the information if there is an information error. Else try to query this in
+`GRANT ALL ON *.* to user@'%' IDENTIFIED BY 'password';`
+`GRANT ALL ON *.* to user@localhost IDENTIFIED BY 'password';`
+`GRANT ALL ON *.* to user@'%' IDENTIFIED BY 'password';`
+Where you can change the user@ip and password
 
 
