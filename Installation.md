@@ -49,6 +49,7 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 
 # Common Problems:
 
+### Error 1
 **Error:**
 `Fatal error: Can't use function return value in write context in install.php on line 266`
 
@@ -60,8 +61,7 @@ Your PHP version is not 5.5+
 
 Update your PHP version to 5.5+
 
-
-
+### Error 2
 **Error:**
 `No connection could be made because the target machine actively refused it.`
 
