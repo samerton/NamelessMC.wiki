@@ -60,6 +60,8 @@ Your PHP version is not 5.5+
 
 Update your PHP version to 5.5+
 
+
+
 **Error:**
 `No connection could be made because the target machine actively refused it.`
 
