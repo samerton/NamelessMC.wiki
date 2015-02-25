@@ -77,8 +77,6 @@ Look at your mySql Information and fix the information if there is an informatio
 
 `GRANT ALL ON *.* to user@localhost IDENTIFIED BY 'password';`
 
-`GRANT ALL ON *.* to user@'%' IDENTIFIED BY 'password';`
-
 Where you can change the user@ip and password
 
 
