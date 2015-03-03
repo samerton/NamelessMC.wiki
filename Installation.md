@@ -67,7 +67,7 @@ Update your PHP version to 5.5+
 
 **Meaning:**
 
-Your mySql information is wrong or the mysql database is on a different server and the ip is blocked by mysql.
+Your mySql information is wrong, the mysql database is on a different server and the ip is blocked by mysql. then there are also the possibility that the firewall is blocking it. Finally it's lisening on a different IP.
 
 **Fix:**
 
@@ -79,4 +79,10 @@ Look at your mySql Information and fix the information if there is an informatio
 
 Where you can change the user@ip and password
 
+Else change
 
+`Localhost`
+
+To
+
+`127.0.0.1`
