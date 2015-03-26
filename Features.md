@@ -1,7 +1,7 @@
 The features of NamelessMC include:
 
 * Entirely modular - simply enable/disable the pages you don't want
-* Buycraft integration - have special donor ranks on your site from a Buycraft store
+* Donation store integration - have special donor ranks on your site from a Buycraft or Minecraft Market store
 * User accounts are linked to the Minecraft UUIDs
 * User friendly and feature-rich forum software - includes reputation system and a friend system
 * Moderator control panel - warn users and view/comment on reported posts
