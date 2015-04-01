@@ -15,6 +15,10 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 3. Simply follow the installation
 4. Done! Enjoy using NamelessMC
 
+# Youtube Video:
+
+https://www.youtube.com/watch?v=_J2XTASXLqM
+
 # Common Problems:
 
 ### Error 1
