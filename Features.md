@@ -9,6 +9,7 @@ The features of NamelessMC include:
 * Vote page, Donate page
 * Switch between Bootstrap/Bootswatch themes at any time
 * View infractions from your Minecraft server
+* ModernBB and Wordpress/BBPress converters
 
 
 "Todo" list:
