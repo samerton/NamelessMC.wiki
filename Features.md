@@ -11,7 +11,7 @@ The features of NamelessMC include:
 * View infractions from your Minecraft server
 
 
-Planned features:
+"Todo" list:
 * User accounts fully integrated with server statistics
 * Stats page (including MCMMO)
 * View performance statistics from your Minecraft server in the Admin panel
@@ -22,6 +22,7 @@ Planned features:
 * Xenforo, phpBB, MyBB and IPBoard converters
 * Voice server (Mumble or Teamspeak) status module
 * Complete custom page functionality
+* Redirect after login
 
 
 If you wish to suggest a idea, please post it [here](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/).
