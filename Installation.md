@@ -10,11 +10,10 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 
 # Installation Guide:
 
-1. Download NamelessMC from [here](https://github.com/samerton/NamelessMC/wiki/Overview#downloads--support) and upload it to your web server
-2. Load the index page in your web browser, you will be redirected to the installer
-NOTE THIS HAS TO ONLY WORK ON THE MAIN PAGE THIS IS A STANDALONE PACKAGE
-3. Simply follow the installation
-4. Done! Enjoy using NamelessMC
+1. Download NamelessMC from [here](https://github.com/samerton/NamelessMC/wiki/Overview#downloads--support) and upload it to your web server. Please note, this must be installed in the root as this is a standalone package.
+2. Load the index page in your web browser, you will be redirected to the installer.
+3. Simply follow the installation.
+4. Done! Enjoy using NamelessMC.
 
 # Youtube Video:
 
