@@ -24,6 +24,7 @@ The features of NamelessMC include:
 * Voice server (Mumble or Teamspeak) status module
 * Complete custom page functionality
 * Redirect after login
+* Flag users as spam accounts and ban IP addresses
 
 
 If you wish to suggest a idea, please post it [here](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/).
