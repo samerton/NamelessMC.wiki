@@ -18,7 +18,7 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 # Youtube Video:
 
 https://www.youtube.com/watch?v=_J2XTASXLqM
-UPDATED VIDEO 
+*UPDATED VIDEO 
 https://www.youtube.com/watch?v=s4R_4jWerLU&feature=youtu.be
 
 # Common Problems:
