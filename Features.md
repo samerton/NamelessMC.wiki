@@ -1,34 +1,35 @@
-The features of NamelessMC include:
+Version 1.0 coming soon. Features:
 
-* Modular - simply enable/disable the pages you don't want
-* Donation store integration - have special donor ranks on your site from a Buycraft or Minecraft Market store
-* User accounts are linked to the Minecraft UUIDs
-* User friendly and feature-rich forum software - includes reputation system and a friend system
-* Moderator control panel - warn users and view/comment on reported posts
-* Admin control panel - control all aspects of your site
-* Vote page, Donate page
-* Staff applications
-* Switch between Bootstrap/Bootswatch themes at any time
-* View infractions from your Minecraft server
-* ModernBB and Wordpress/BBPress converters
+- Template and theme system
+- Languages
+- Addon system
+- New "core modules"
+- Forum topic labels (not yet permission based, working on that)
+- Subforums
+- Alerts system, including popup notifications upon user tagging or a new staff application
+- Small additions including page loading time and the ability to enable/disable error reporting from the AdminCP
+- New email system
+- API and plugin support
+- Ability to disable UUID linking, allowing support for offline mode servers
+- Completion of custom page system
+- Server statistics integration
+- Staff and member lists
 
+Included addons:
+- Donate
+- Infractions
+- Voting
 
-"Todo" list:
-* User accounts fully integrated with server statistics
-* Stats page (including MCMMO)
-* View performance statistics from your Minecraft server in the Admin panel
-* Forum topic labels (permission based)
-* Tickets
-* Subforums
-* Xenforo, phpBB, MyBB and IPBoard converters
-* Voice server (Mumble or Teamspeak) status module
-* Complete custom page functionality
-* Redirect after login
-* Flag users as spam accounts and ban IP addresses
-* Ability to allow guests to view donate page
-* Ability to change descriptions from Buycraft or MinecraftMarket sync
+Included "core modules":
+- Google Analytics
+- Social media
+- Registration
+- Voice server status
+
+Planned available addons (these will need to be downloaded separately): 
+- PermissionsEX control panel
+- Stats
+- Tickets
 
 
 If you wish to suggest a idea, please post it [here](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/).
-
-
