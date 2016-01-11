@@ -35,7 +35,7 @@ Your webserver is not configured to allow .htaccess files
 
 **Fix:**
 
-Varies depending on the server configuration, however here is a guide for [Ubuntu and Apache](https://help.ubuntu.com/community/EnablingUseOfApacheHtaccessFiles)
+Varies depending on the server configuration, however here is a guide for [Ubuntu and Apache](https://help.ubuntu.com/community/EnablingUseOfApacheHtaccessFiles). Otherwise the rewrite engine is not on [Enable mod_rewrite Stacktrace](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-2). 
 
 ### Error 2
 **Error:**
